@@ -28,3 +28,5 @@ If you need to save the current draw as an image file you need to add storage pe
 ```
 
 Or for versions of Android 5.0 or later, you need to do a permission request. See [Android Requesting Permissions Doc](https://developer.android.com/training/permissions/requesting.html)
+
+This is it for configuring the DrawView library. Next step [Customizing attributes]()
