@@ -8,7 +8,7 @@ DrawView is a view for Android which contains features like:
 
 ###Basics
 - [Configure](Configure)
-- [Using DrawView](Using_DrawView)
+- [Using DrawView](Using DrawView)
 - [Attributes](Attributes)
 
 ###Tools
