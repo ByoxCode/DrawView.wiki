@@ -17,7 +17,5 @@ mDrawView.setDrawColor(newPaint.getColor())
          .setAntiAlias(newPaint.isAntiAlias())
          .setLineCap(newPaint.getStrokeCap())
          .setFontFamily(newPaint.getTypeface())
-         .setFontSize(fontSize);
+         .setFontSize(newPaint.getTextSize());
 ```
-
-**_Note:_** As you can see, the only attribute that you can't get from paint instace, is font size.
