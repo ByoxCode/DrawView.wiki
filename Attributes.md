@@ -38,7 +38,7 @@ mDrawView.setDrawColor(newPaint.getColor())
          .setAntiAlias(newPaint.isAntiAlias())
          .setLineCap(newPaint.getStrokeCap())
          .setFontFamily(newPaint.getTypeface())
-         .setFontSize(fontSize);
+         .setFontSize(newPaint.getTextSize());
  ```
 
 I use a new Paint instance and read all the attributes from that, but you can assign it directly.
