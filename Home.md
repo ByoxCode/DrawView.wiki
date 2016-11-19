@@ -7,7 +7,7 @@ DrawView is a view for Android which contains features like:
 4. Posibility for save the draw into image
 
 ###Basics
-- [Configure](Configure)
+- [1.1 Configure](Configure)
 - [Using DrawView](Using DrawView)
 - [Attributes](Attributes)
 
