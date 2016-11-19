@@ -12,7 +12,7 @@ DrawView is a view for Android which contains features like:
 - [1.3 Attributes](1.3 Attributes)
 
 ###2. Tools
-- [2.1 Changing attributes for drawing](2.1 Changing_attributes)
+- [2.1 Changing attributes for drawing](2.1 Changing attributes)
 - [2.2 Clearing content/Undo & Redo actions](2.2 Clearing)
-- [2.3 Save the current content](2.3 Save_content)
+- [2.3 Save the current content](2.3 Save content)
 
