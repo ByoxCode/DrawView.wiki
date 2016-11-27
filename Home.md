@@ -16,3 +16,5 @@ DrawView is a view for Android which contains features like:
 - [2.2 Clearing content/Undo & Redo actions](2.2 Clearing)
 - [2.3 Save the current content](2.3 Save content)
 
+##Donate
+- [3.1 Contribute for develop more libraries](3.1 Contribute for develop more libraries)
