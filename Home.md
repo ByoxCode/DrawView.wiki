@@ -11,6 +11,7 @@ DrawView is a view for Android which contains features like:
 ### 1. Basics
 * [1.1 Configure](https://github.com/ByoxCode/DrawView/wiki/1.1-Configure)
 * [1.2 Using DrawView](https://github.com/ByoxCode/DrawView/wiki/1.2-Using-DrawView)
+* [1.3 Using DrawCameraView] (https://github.com/ByoxCode/DrawView/wiki/1.3-DrawCameraView)
 * [1.4 Attributes](https://github.com/ByoxCode/DrawView/wiki/1.4-Attributes)
 
 ### 2. Tools
